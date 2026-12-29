@@ -1,0 +1,23 @@
+{
+  "name": "tg-web-personal",
+  "private": true,
+  "type": "module",
+  "license": "GPL-3.0-only",
+  "version": "1.2.2",
+  "engines": {
+    "node": ">=22.19.0"
+  },
+  "scripts": {
+    "test": "node --test test.mjs notify.test.mjs",
+    "deploy": "node deploy.mjs",
+    "check": "node check.mjs",
+    "build": "node build.mjs",
+    "pretest": "node build.mjs",
+    "predeploy": "node build.mjs",
+    "check:public": "node audit-public.mjs"
+  },
+  "devDependencies": {
+    "wrangler": "4.177.0",
+    "miniflare": "5.20261217.1"
+  }
+}
